@@ -1,0 +1,69 @@
+/* Custom styles for Streamlit App */
+
+/* Styling for challenge images and hover effects */
+.hover-effect {
+    position: relative;
+    width: 100%;
+    height: 300px;  /* Fixed height for the square box */
+    transition: all 0.3s ease-in-out;
+    margin-bottom: 10px;
+}
+
+.hover-effect:hover {
+    opacity: 0.7;
+}
+
+.hover-effect img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  /* Ensures image fits the square */
+    border-radius: 10px;
+}
+
+.hover-effect .overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    display: none;
+}
+
+.hover-effect:hover .overlay {
+    display: block;
+}
+
+/* Custom button styling */
+.stButton > button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.stButton > button:hover {
+    background-color: #45a049;
+}
+
+/* Styling for challenge section layout */
+.challenge-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.challenge-container .challenge {
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+}
+
+.challenge-container .challenge img {
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+}

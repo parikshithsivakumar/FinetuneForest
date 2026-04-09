@@ -1,0 +1,76 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Exclude ALL CSV files except main datasets
+*.csv
+!DatasetMain/*.csv
+
+# Exclude all saved models (they're too large - users can download separately)
+models/saved_models/
+
+# Model checkpoint files
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Training artifacts
+notebooks/logs/
+notebooks/results/
+notebooks/tmp_trainer/
+notebooks/*.pt
+
+# Large processed files
+cleaned_deforestation_tweets*.csv
+deforestation_tweets_with_*.csv
+
+# Logs
+*.log
+tensorboard_logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+.firebase/
+
+# IDE specific
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local testing
+local_test/
+
+# Idea folder
+.idea/
